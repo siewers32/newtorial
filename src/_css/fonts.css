@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'Roboto Flex';
+  font-display: swap;
+  src: url('../_fonts/variable_fonts/roboto_flex.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inconsolata Mono';
+  font-display: swap;
+  src: url('../_fonts/variable_fonts/inconsolata_mono.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+}

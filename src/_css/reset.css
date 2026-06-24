@@ -1,0 +1,47 @@
+@layer base {
+  :root {
+    scroll-behavior: smooth;
+    --c-code: rgb(232, 241, 255);
+    --c-box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+    --c-box-shadow-hover: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    --c-primary: #0f2951;      /* Bright Blue */
+    --c-secondary: #6345ab;    /* Soft Purple */
+    --c-success: #10b981;      /* Emerald Green */
+    --bg-header: #e0e0e0;
+    --bg-main: light-dark(#ffffff, #121212);
+    --bg-card: light-dark(#f9fafb, #1e1e1e);
+    --text-main: light-dark(#1f2937, #f3f4f6);
+    --border-color: light-dark(#e5e7eb, #374151);
+    --font-family: 'Roboto Flex', 'Arial', sans-serif;
+    --code-font: 'Inconsolata Mono', monospace;
+    --line-height: 1.8rem;
+    --font-size: 16px;
+
+  }
+
+
+  *, *::before, *::after {
+
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    line-height: var(--line-height);
+  }
+
+  code {
+    font-family: var(--code-font);
+  }
+
+  /* Zorg dat afbeeldingen niet buiten hun container breken */
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+}
